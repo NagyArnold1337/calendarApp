@@ -62,12 +62,3 @@ mvn spring-boot:run
 - Password: 1234567
 
 ---
-
-
-
-Setup instructions
-How to run the application
-Any assumptions you made
-Any features you did not complete
-Any optional improvements you added
-
